@@ -225,6 +225,7 @@ __marimo__/
 *.arrow
 *.pkl
 *.pickle
+.DS_Store
 
 # Modèles et résultats générés
 *.joblib
